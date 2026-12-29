@@ -1,0 +1,80 @@
+[
+  {
+    "id": "lap-01",
+    "kategori": "istiadat",
+    "label": "Istiadat Pentauliahan",
+    "tarikh": "Tahunan",
+    "tahun": "2026",
+    "tarikhRekod": "2026-01-06T08:00:00Z",
+    "tajuk": "Perbarisan Pentauliahan Lt. Muda (PA)",
+    "penerangan": "Pakaian Seragam No. 1 Istiadat dengan watikah pelantikan rasmi Ketua Pesuruhjaya APM.",
+    "tema": "navy",
+    "status": "Aktif",
+    "gambarUrls": []
+  },
+  {
+    "id": "lap-02",
+    "kategori": "latihan",
+    "label": "Kemahiran FRLS",
+    "tarikh": "Semester 2",
+    "tahun": "2026",
+    "tarikhRekod": "2026-01-05T08:00:00Z",
+    "tajuk": "Simulasi First Responder & Life Support",
+    "penerangan": "Latihan praktikal CPR, pengendalian AED, pengurusan trauma dan kawad usungan kecemasan.",
+    "tema": "orange",
+    "status": "Aktif",
+    "gambarUrls": []
+  },
+  {
+    "id": "lap-03",
+    "kategori": "latihan",
+    "label": "Melawan Kebakaran",
+    "tarikh": "Semester 2",
+    "tahun": "2026",
+    "tarikhRekod": "2026-01-04T08:00:00Z",
+    "tajuk": "Kawad Hos & Pengungsian Bangunan",
+    "penerangan": "Latihan membentang serta menggulung hos bomba dan penggunaan alat pemadam api di lapangan.",
+    "tema": "blue",
+    "status": "Aktif",
+    "gambarUrls": []
+  },
+  {
+    "id": "lap-04",
+    "kategori": "komuniti",
+    "label": "Pengurusan Bencana",
+    "tarikh": "Semester 3",
+    "tahun": "2026",
+    "tarikhRekod": "2026-01-03T08:00:00Z",
+    "tajuk": "Simulasi Pusat Pemindahan Sementara (PPS)",
+    "penerangan": "Aplikasi MKN Arahan No. 20 merangkumi pendaftaran mangsa, logistik bantuan & kebajikan.",
+    "tema": "emerald",
+    "status": "Aktif",
+    "gambarUrls": []
+  },
+  {
+    "id": "lap-05",
+    "kategori": "istiadat",
+    "label": "Kawad Kaki & Tongkat",
+    "tarikh": "Semester 1-5",
+    "tahun": "2026",
+    "tarikhRekod": "2026-01-02T08:00:00Z",
+    "tajuk": "Latihan Kawad Kaki & Istiadat Kampus",
+    "penerangan": "Penerapan disiplin tinggi melalui Pelajaran 1-37, Kawad Tongkat serta Kawad Istiadat.",
+    "tema": "indigo",
+    "status": "Aktif",
+    "gambarUrls": []
+  },
+  {
+    "id": "lap-06",
+    "kategori": "komuniti",
+    "label": "Program Komuniti",
+    "tarikh": "Sepanjang Sesi",
+    "tahun": "2026",
+    "tarikhRekod": "2026-01-01T08:00:00Z",
+    "tajuk": "Karnival Komuniti & Kesiapsiagaan Awam",
+    "penerangan": "Program kesedaran keselamatan awam bersama warga UiTM Shah Alam dan komuniti setempat.",
+    "tema": "amber",
+    "status": "Aktif",
+    "gambarUrls": []
+  }
+]
